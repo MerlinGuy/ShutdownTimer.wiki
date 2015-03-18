@@ -16,4 +16,4 @@ _I wrote the application originally to start Pandora at bedtime and then after 3
 
 ![text](http://www.ftcollinsresearch.org/img/main1.png)
 
-![Settings photo not found](images/settings1.png)
+![text](https://github.com/MerlinGuy/ShutdownTimer/blob/master/images/settings1.png)
