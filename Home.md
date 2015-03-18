@@ -12,3 +12,8 @@ _I wrote the application originally to start Pandora at bedtime and then after 3
 * Kill off the started application
 * Mute any Bluetooth device's notifications (such as low battery)
 
+##Guide
+
+![Main image not found](http://www.ftcollinsresearch.org/img/main1.png)
+
+![Settings photo not found](http://www.ftcollinsresearch.org/img/settings1.png)
