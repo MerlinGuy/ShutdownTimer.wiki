@@ -18,8 +18,8 @@ _I wrote the application originally to start Pandora at bedtime and then after 3
 [[images/main1.png]]
 
 1. Saved Timers for quick select
-1. Applications to run at Timer start
-1. Count down remaining timer
+1. Application to run at start (optional)
+1. Time remaining in countdown
 1. Add minutes by clicking the amount
 1. Subtract minutes by clicking the amount
 1. Disable Bluetooth at countdown complete
@@ -28,6 +28,8 @@ _I wrote the application originally to start Pandora at bedtime and then after 3
 1. Start Timer
 1. Quit Application
 1. Save / Delete Timer
+
+`Note: Time, Bluetooth, Wifi, and Mute changes are saved automatically`
 
 ###Setting Page
 [[images/settings1.png]]
