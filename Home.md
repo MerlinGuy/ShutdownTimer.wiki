@@ -14,6 +14,6 @@ _I wrote the application originally to start Pandora at bedtime and then after 3
 
 ##Guide
 
-![text](http://www.ftcollinsresearch.org/img/main1.png)
+![[images/main1.png]]
 
 ![text](https://github.com/MerlinGuy/ShutdownTimer/blob/master/images/settings1.png)
