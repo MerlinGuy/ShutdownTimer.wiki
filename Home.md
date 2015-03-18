@@ -31,5 +31,8 @@ _I wrote the application originally to start Pandora at bedtime and then after 3
 
 `Note: Time, Bluetooth, Wifi, and Mute changes are saved automatically`
 
-###Setting Page
+###Settings Page
 [[images/settings1.png]]
+
+1. In "Test Mode" the countdown timer will default to 10 seconds
+1. If selected the application will exit upon countdown completion
