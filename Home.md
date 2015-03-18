@@ -14,6 +14,20 @@ _I wrote the application originally to start Pandora at bedtime and then after 3
 
 ##Guide
 
-![[images/main1.png]]
+###Main Page
+[[images/main1.png]]
 
-![[images/settings1.png]]
+1. Saved Timers for quick select
+1. Applications to run at Timer start
+1. Count down remaining timer
+1. Add minutes by clicking the amount
+1. Subtract minutes by clicking the amount
+1. Disable Bluetooth at countdown complete
+1. Disable Wifi at countdown complete
+1. Mute android media volume at countdown complete
+1. Start Timer
+1. Quit Application
+1. Save / Delete Timer
+
+###Setting Page
+[[images/settings1.png]]
