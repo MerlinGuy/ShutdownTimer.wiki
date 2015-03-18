@@ -14,6 +14,6 @@ _I wrote the application originally to start Pandora at bedtime and then after 3
 
 ##Guide
 
-![Main image not found](images/main1.png)
+![Main image not found](https://github.com/MerlinGuy/ShutdownTimer/row/master/images/main1.png)
 
 ![Settings photo not found](images/settings1.png)
